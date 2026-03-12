@@ -1,0 +1,7 @@
+fiftyone==1.13.4
+mediapipe==0.10.14
+opencv-python==4.11.0.86
+pyopenal==0.7.11a1
+pyrealsense2==2.55.1.6486
+sounddevice==0.5.5
+ultralytics-thop==2.0.18
